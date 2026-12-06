@@ -1,0 +1,16 @@
+Velha Arena — verificação do projeto
+
+Node.js — npm test: nove testes. Cobertura de vitória, empate, validação de
+jogadas, comportamento do computador, ordenação e janela do ranking.
+
+Expo: geração dos bundles web, iOS e Android.
+
+Expo web + Firebase Emulator Suite: cadastro, login, uma vitória contra o
+computador com acréscimo de 10 pontos, persistência após sair e entrar, ranking
+com quatro jogadores acima e quatro abaixo, dois duelos simultâneos e bloqueio
+do turno adversário. A atualização de pontos sem o documento de partida foi
+rejeitada pelas regras do Firestore.
+
+A captura usa contas e partidas de teste. O vídeo incorpora comentários escritos
+sobre a arquitetura e o banco. A validação em aparelho via Expo Go e no
+projeto Firebase remoto depende da publicação.
