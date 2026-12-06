@@ -1,4 +1,4 @@
-# Velha Arena — Jogo da Velha
+# Velha-Arena
 
 Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e-mail, partidas contra o computador, ranking global e duelos online por turnos. Cada vitória no modo single-player vale 10 pontos; derrotas e empates não alteram a pontuação.
 
@@ -16,7 +16,7 @@ Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e
 
 ![QR Code de execução do Velha Arena no Expo Go](PRESENTATION/qrcode.png)
 
-[Abra o Velha Arena no Expo Snack](https://snack.expo.dev/-QJW1uwCteuRYl4AsSyUw) para acessar o app com login online.
+[Abra o Velha-Arena no Expo Snack](https://snack.expo.dev/nA6nPubRDmeoGNSSN1MLd) para acessar o app com login online.
 
 <!-- EXPO_GO_END -->
 
