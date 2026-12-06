@@ -66,17 +66,3 @@ VelhaArena/
 
 A camada de apresentação é separada da lógica de jogo e da persistência. `App.js` acompanha o estado de autenticação e controla a navegação. `ui.js` fornece botões, campos e tabuleiro reutilizáveis. As telas controlam o estado com hooks. As funções puras de jogo e ranking podem ser testadas sem instalar React Native. Os serviços Firebase centralizam autenticação, transações e ouvintes em tempo real. O modelo de banco e as regras de acesso estão em `SRC/bd/`.
 
-
-## Ambiente de demonstração
-
-O Firebase Emulator Suite permite rodar o app com contas fictícias e testar as mesmas regras do Firestore. Na pasta `SRC`, após `npm ci`, execute em terminais separados:
-
-```bash
-npx firebase-tools emulators:start --project demo-tictac-arena --only auth,firestore --import bd/exportacao-emulador
-```
-
-```bash
-EXPO_PUBLIC_FIREBASE_EMULATOR_HOST=127.0.0.1 npx expo start --web
-```
-
-No PowerShell, use `$env:EXPO_PUBLIC_FIREBASE_EMULATOR_HOST = "127.0.0.1"` antes de iniciar o Expo. Crie suas contas no emulador para testar. A exportação contém documentos fictícios do Firestore.
