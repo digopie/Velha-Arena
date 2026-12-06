@@ -24,26 +24,6 @@ Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e
 
 React Native, JavaScript, Expo SDK 58, Expo Go, Firebase JS SDK, Firebase Authentication, Cloud Firestore, AsyncStorage, Node.js e GitHub.
 
-## Configuração facilitada no Windows
-
-Use `CONFIGURAR_WINDOWS.bat` para inserir a configuração Web do Firebase, os dados dos integrantes e a URL do GitHub, e depois `INICIAR_WINDOWS.bat` para instalar dependências, testar e iniciar o Expo. Também é possível usar `npm run configurar` dentro de SRC.
-
-## Instalação e execução no VS Code (Windows, macOS ou Linux)
-
-1. Instale o Node.js 22.13 ou superior, VS Code e Expo Go no telefone.
-2. Abra o terminal do VS Code na pasta do repositório. Execute:
-   ```bash
-   cd SRC
-   npm install
-   npx expo install --fix
-   npx expo-doctor
-   ```
-3. O projeto `velha-arena` já está criado e configurado. Siga os passos 4 a 6 somente se quiser usar outro projeto Firebase.
-4. Em Authentication > Sign-in method, habilite E-mail/senha.
-5. Em Firestore Database, crie um banco de dados em modo de produção. Na aba Regras, substitua as regras por todo o conteúdo de `SRC/bd/firestore.rules` e clique em Publicar.
-6. Em Configurações do projeto > Geral > Seus aplicativos, registre um aplicativo Web (ícone `</>`), sem precisar configurar Hosting. Copie os seis valores do objeto firebaseConfig para `SRC/src/services/firebase.js`. São identificadores de cliente do Firebase; jamais use uma conta de serviço ou chave privada no aplicativo/repositório.
-7. Execute `npx expo start` no terminal. Se o celular e o computador não estiverem na mesma rede, use `npx expo start --tunnel`. No iPhone, escaneie pela câmera; no Android, pelo Expo Go. O QR do servidor local/túnel deixa de funcionar quando o servidor é desligado.
-
 ## Como jogar
 
 - Cadastre-se com nome de jogador, e-mail e senha de no mínimo seis caracteres. O e-mail e a senha são geridos pelo Authentication; não são guardados na coleção pública de ranking.
