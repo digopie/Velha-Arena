@@ -8,7 +8,7 @@ Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e
 |---|---|---|
 | Diego Oliveira Peixoto | [@digopie](https://github.com/digopie) | diegoop060@gmail.com |
 
-**Professor:** [Will Ricardo dos Santos Machado]
+**Professor:** Will Ricardo dos Santos Machado
 
 ## Expo Go
 
