@@ -1,0 +1,26 @@
+{
+  "name": "tictac-arena",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "test": "node --test tests/*.test.cjs",
+    "configurar": "node scripts/configurar.cjs",
+    "demo": "node scripts/demo.cjs",
+    "qr": "node scripts/qr.cjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "58.0.18",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "^58.0.0",
+    "firebase": "^12.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-web": "0.21.4"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
