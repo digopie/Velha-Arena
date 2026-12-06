@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+.env
+.env.*
+*.log
+*.pem
+*serviceAccount*.json
+*service-account*.json
+firebase-debug.log
