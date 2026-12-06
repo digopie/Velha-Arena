@@ -2,7 +2,7 @@
 
 Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e-mail, partidas contra o computador, ranking global e duelos online por turnos. Cada vitória no modo single-player vale 10 pontos; derrotas e empates não alteram a pontuação.
 
-## Integrantes
+## Integrante
 
 | Nome completo | Usuário GitHub | E-mail cadastrado no GitHub |
 |---|---|---|
