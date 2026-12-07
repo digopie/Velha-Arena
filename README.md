@@ -16,7 +16,7 @@ Aplicação móvel de jogo da velha para Android e iOS, com autenticação por e
 
 ![QR Code de execução do Velha Arena no Expo Go](PRESENTATION/qrcode.png)
 
-[Abra o Velha-Arena no Expo Snack](https://snack.expo.dev/K5-o5uQ4xaJzPEXlDLL-h) para acessar o app.
+[Abra o Velha-Arena no Expo Snack](https://snack.expo.dev/r2qLlfJzYWWCgaR193Nx7) para acessar o app.
 
 <!-- EXPO_GO_END -->
 
